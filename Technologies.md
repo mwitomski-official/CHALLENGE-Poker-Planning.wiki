@@ -9,7 +9,7 @@ We would like to use: <br/>
 ✔ **Angular Material**,  <br/>
 
 ## Tools
-✔ Code editor: **Visual Code**,
+✔ Code editor: **Visual Code**, <br/>
 ✔ Design: **Figma**
 
 ## Sites

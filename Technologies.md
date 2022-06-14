@@ -1,4 +1,4 @@
-# Languages/Frameworks
+## Languages/Frameworks
 We would like to use: <br/>
 ✔ **HTML5** with **CSS3**, <br/>
 ✔ **Angular 2+** (newest version Angular), <br/>
@@ -7,9 +7,9 @@ We would like to use: <br/>
 ✔ **NgBootstrap**,  <br/>
 ✔ **Angular Material**,  <br/>
 
-# Tools
+## Tools
 ✔ Code editor: **Visual Code**, <br/>
 ✔ Design: **Figma**
 
-# Sites
+## Sites
 ✔ https://www.angular.love/category/angular/

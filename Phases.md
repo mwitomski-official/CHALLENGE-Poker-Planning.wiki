@@ -7,9 +7,9 @@
 📍 expose cards to button,\
 📍 color where there is high estimation,\
 📍 reset button sessions.\
-📌 Statistics
-📌 List with voting items + JIRA
-📌 Summary
-📌 Room settings
-📌 JSON Settings (in the sense of editing created components if necessary)
-📌 QR code
+📌 Statistics,\
+📌 List with voting items + JIRA,\
+📌 Summary,\
+📌 Room settings,\
+📌 JSON Settings (in the sense of editing created components if necessary),\
+📌 QR code.

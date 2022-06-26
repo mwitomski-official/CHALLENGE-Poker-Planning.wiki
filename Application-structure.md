@@ -19,21 +19,21 @@
 
 📍 [Scenario - 2] - Manually \
 ➡ Adding header + descripion from textbox, \
-➡ Displaying information about the current vote i.e. header top, description left, \
+➡ Displaying information about the current vote i.e. header top, description left,
 
 📌 Arrows on the sides (possibility of going back to previous/next votes) - moving between tasks), \
-📌 After undoing, you can view the history of the vote, i.e. the results, \
+📌 After undoing, you can view the history of the vote, i.e. the results,
 
 ✔ Statistics - abilities: \
 📌 Average (points/hours), \
 📌 Score consistency index, \
-📌 UI Boost: Color according to score -> e.g., red has highest estimation/story point, \
+📌 UI Boost: Color according to score -> e.g., red has highest estimation/story point,
 
 ✔ "Summary" - abilities: \
-📌 Possibility to send email with score of session, \
+📌 Possibility to send email with score of session,
 
 ✔ Room settings - abilities: \
 📌 Deck settings (choice of graphics, choice between story points / hours, points/hours scopes), \
 📌 Voting history, \
 📌 Integration with: JIRA, \
-📌 Basic user info like name, room id, link url, qr code. \
+📌 Basic user info like name, room id, link url, qr code.
